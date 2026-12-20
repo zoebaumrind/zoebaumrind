@@ -13,10 +13,10 @@ I'm looking for full-time roles in brand strategy, consumer insights, and market
 <!-- PROJECTS:START -->
 | Project | What it is | Links |
 |---|---|---|
-| **I Saw the Clips.** | Interactive Culture Lab project | [Visit](https://zoebaumrind.github.io/i-saw-the-clips/) · [Code](https://github.com/zoebaumrind/i-saw-the-clips) |
-| **no context!** | no context! — a retro instant-messenger party game for 2–8 friends. Guess who wrote each anonymous answer. | [Code](https://github.com/zoebaumrind/no-context) |
-| **Somewhere in 2027** | An interactive, illustrated solarpunk world exploring my vision for 2027 | [Visit](https://zoebaumrind.github.io/somewhere-in-2027/) · [Code](https://github.com/zoebaumrind/somewhere-in-2027) |
-| **The Unfinished Internet** | &nbsp; | [Visit](https://zoebaumrind.github.io/unfinished-internet/) · [Code](https://github.com/zoebaumrind/unfinished-internet) |
+| **I Saw the Clips.** | An interactive essay on what entertainment clips do for fans and brands | [Read it](https://zoebaumrind.github.io/i-saw-the-clips/) · [Code](https://github.com/zoebaumrind/i-saw-the-clips) |
+| **no context!** | no context! — a retro instant-messenger party game for 2–8 friends. Guess who wrote each anonymous answer. | [Play it](https://no-context-game.netlify.app/) · [Code](https://github.com/zoebaumrind/no-context) |
+| **Somewhere in 2027** | An interactive, illustrated solarpunk world exploring my vision for 2027 | [Explore it](https://zoebaumrind.github.io/somewhere-in-2027/) · [Code](https://github.com/zoebaumrind/somewhere-in-2027) |
+| **The Unfinished Internet** | My creative lab: culture rabbit holes, film research and unfinished experiments | [Visit](https://zoebaumrind.github.io/unfinished-internet/) · [Code](https://github.com/zoebaumrind/unfinished-internet) |
 <!-- PROJECTS:END -->
 
 _This list updates itself every day from my public repos._

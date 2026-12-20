@@ -21,6 +21,10 @@ TITLES = {
     "somewhere-in-2027": "Somewhere in 2027",
     "unfinished-internet": "The Unfinished Internet",
 }
+# Fallback site links for repos whose About box has no website yet.
+WEBSITES = {"no-context": "https://no-context-game.netlify.app/"}
+# Link text for the site link (default "Visit").
+LINK_LABELS = {"no-context": "Play it", "somewhere-in-2027": "Explore it", "i-saw-the-clips": "Read it"}
 START, END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
 
 
@@ -52,11 +56,11 @@ def build_table(repos):
         if r["name"].lower() in SKIP:
             continue
         links = []
-        site = (r.get("homepage") or "").strip()
+        site = (r.get("homepage") or "").strip() or WEBSITES.get(r["name"].lower(), "")
         if not site and r.get("has_pages"):
             site = f"https://{USER}.github.io/{r['name']}/"
         if site:
-            links.append(f"[Visit]({site})")
+            links.append(f"[{LINK_LABELS.get(r['name'].lower(), 'Visit')}]({site})")
         links.append(f"[Code]({r['html_url']})")
         rows.append(f"| **{cell(pretty_name(r['name']))}** | {cell(r.get('description')) or '&nbsp;'} | {' · '.join(links)} |")
     head = "| Project | What it is | Links |\n|---|---|---|"
