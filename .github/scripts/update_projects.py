@@ -44,6 +44,16 @@ def pretty_name(name):
     return name.replace("-", " ").replace("_", " ").title()
 
 
+def strip_title(desc, name):
+    """Drop a leading "Name — " from a description that repeats the project name."""
+    desc = (desc or "").strip()
+    m = re.match(r"\s*" + re.escape(name) + r"\s*[—–:-]\s*", desc, re.I)
+    if m and desc[m.end():]:
+        rest = desc[m.end():]
+        return rest[0].upper() + rest[1:]
+    return desc
+
+
 def cell(text):
     return (text or "").replace("|", "\\|").replace("\n", " ").strip()
 
@@ -62,7 +72,7 @@ def build_table(repos):
         if site:
             links.append(f"[{LINK_LABELS.get(r['name'].lower(), 'Visit')}]({site})")
         links.append(f"[Code]({r['html_url']})")
-        rows.append(f"| **{cell(pretty_name(r['name']))}** | {cell(r.get('description')) or '&nbsp;'} | {' · '.join(links)} |")
+        rows.append(f"| **{cell(pretty_name(r['name']))}** | {cell(strip_title(r.get('description'), pretty_name(r['name']))) or '&nbsp;'} | {' · '.join(links)} |")
     head = "| Project | What it is | Links |\n|---|---|---|"
     return head + "\n" + "\n".join(rows)
 
