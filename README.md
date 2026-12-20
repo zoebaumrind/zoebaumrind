@@ -10,12 +10,16 @@ I'm looking for full-time roles in brand strategy, consumer insights, and market
 
 #### Things I've built
 
+<!-- PROJECTS:START -->
 | Project | What it is | Links |
 |---|---|---|
-| **I Saw the Clips.** | An interactive editorial on how the clipping economy is changing entertainment discovery, fandom, and what brands should measure. | [Read it](https://zoebaumrind.github.io/i-saw-the-clips/) · [Code](https://github.com/zoebaumrind/i-saw-the-clips) |
-| **no context!** | A retro instant-messenger party game for 2 to 8 friends: answer anonymously, then guess who wrote what. React, TypeScript, and a live multiplayer backend. | [Play it](https://no-context-game.netlify.app/) · [Code](https://github.com/zoebaumrind/no-context) |
-| **Somewhere in 2027** | An illustrated, point-and-click solarpunk apartment that explores my vision for 2027. | [Explore it](https://zoebaumrind.github.io/somewhere-in-2027/) · [Code](https://github.com/zoebaumrind/somewhere-in-2027) |
-| **The Unfinished Internet** | A digital garden of cultural rabbit holes and ideas in progress, from directors' recurring casts to internet subcultures. | [Visit it](https://zoebaumrind.github.io/unfinished-internet/) · [Code](https://github.com/zoebaumrind/unfinished-internet) |
+| **I Saw the Clips.** | Interactive Culture Lab project | [Visit](https://zoebaumrind.github.io/i-saw-the-clips/) · [Code](https://github.com/zoebaumrind/i-saw-the-clips) |
+| **no context!** | no context! — a retro instant-messenger party game for 2–8 friends. Guess who wrote each anonymous answer. | [Code](https://github.com/zoebaumrind/no-context) |
+| **Somewhere in 2027** | An interactive, illustrated solarpunk world exploring my vision for 2027 | [Visit](https://zoebaumrind.github.io/somewhere-in-2027/) · [Code](https://github.com/zoebaumrind/somewhere-in-2027) |
+| **The Unfinished Internet** | &nbsp; | [Visit](https://zoebaumrind.github.io/unfinished-internet/) · [Code](https://github.com/zoebaumrind/unfinished-internet) |
+<!-- PROJECTS:END -->
+
+_This list updates itself every day from my public repos._
 
 #### Tools I use
 
